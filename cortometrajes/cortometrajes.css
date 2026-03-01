@@ -1,0 +1,26 @@
+
+.hero-cortometrajes {
+  height: 260px;
+  position: relative;
+  overflow: hidden;
+  max-width: 900px;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+
+.video-cine {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.video-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+  border-radius: 10px;
+  display: block;
+}
+
+/* VERIFICADO/*

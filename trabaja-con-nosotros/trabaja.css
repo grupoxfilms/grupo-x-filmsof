@@ -1,0 +1,96 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #000;
+  margin: 0;
+}
+
+/* HERO */
+
+.hero-contacto {
+  height: 200px;
+  position: relative;
+  overflow: hidden;
+}
+
+.travel-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.travel-hero-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0,0,0,0.5);
+}
+
+.travel-hero-overlay h1 {
+  color: #00ff2a;
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+/* FORM */
+
+form {
+  padding: 50px;
+  margin: 40px auto;
+  width: 450px;
+  background: linear-gradient(135deg, #0b3f12, #0f6313);
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0,255,0,0.25);
+  text-align: center;
+}
+
+form h2 {
+  color: white;
+  margin-bottom: 25px;
+}
+
+/* INPUTS */
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+label {
+  color: white;
+  margin-bottom: 6px;
+}
+
+input,
+textarea {
+  padding: 12px;
+  border-radius: 12px;
+  border: 2px solid #00ff2a;
+  background: black;
+  color: #00ff2a;
+  margin-bottom: 15px;
+}
+
+/* BOTÓN */
+
+.btn-team {
+  margin-top: 20px;
+  padding: 12px 30px;
+  background: #00ff2a;
+  color: black;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-team:hover {
+  background: #00c81f;
+  transform: scale(1.05);
+}
+
+/* CODIGO VALIDADO */
